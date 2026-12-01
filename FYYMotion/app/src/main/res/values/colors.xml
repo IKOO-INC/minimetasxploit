@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#6C5CE7</color>
+    <color name="brand_dark">#5845D1</color>
+    <color name="brand_soft">#ECE9FD</color>
+
+    <color name="income">#2ECC71</color>
+    <color name="expense">#FF8C42</color>
+
+    <color name="bg_status_masuk">#8E8E93</color>
+    <color name="bg_status_antrian">#FFB340</color>
+    <color name="bg_status_proses">#5AA9FF</color>
+    <color name="bg_status_revisi">#FF7A59</color>
+    <color name="bg_status_selesai">#2ECC71</color>
+    <color name="bg_status_batal">#FF5A5A</color>
+
+    <color name="background">#F5F5F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1D1D1F</color>
+    <color name="text_secondary">#86868B</color>
+    <color name="divider">#E5E5EA</color>
+
+    <color name="icon_on_brand">#FFFFFFFF</color>
+    <color name="icon_secondary">#86868B</color>
+
+    <color name="ic_launcher_background">#6C5CE7</color>
+</resources>

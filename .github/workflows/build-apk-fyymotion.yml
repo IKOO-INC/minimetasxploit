@@ -1,0 +1,59 @@
+name: Build & Sign APK (FYYMotion)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          build-tools: 34.0.0
+          platforms: android-34
+
+      - name: Generate keystore
+        env:
+          KS_PASS: ${{ secrets.FYYMOTION_KS_PASS }}
+        run: |
+          keytool -genkeypair -v \
+            -alias fyymotion \
+            -keyalg RSA -keysize 2048 \
+            -validity 9460 \
+            -keystore fyymotion.jks \
+            -storepass "$KS_PASS" -keypass "$KS_PASS" \
+            -dname "CN=FYYMOTION Mobile, OU=App, O=Fyy, L=Jakarta, ST=Jakarta, C=ID"
+
+      - name: Build release APK (Gradle)
+        working-directory: FYYMotion
+        run: ./gradlew :app:assembleRelease --no-daemon
+
+      - name: Sign APK (v1+v2+v3)
+        env:
+          KS_PASS: ${{ secrets.FYYMOTION_KS_PASS }}
+        run: |
+          mkdir -p out
+          "$ANDROID_HOME/build-tools/34.0.0/zipalign" -p -f 4 \
+            FYYMotion/app/build/outputs/apk/release/app-release-unsigned.apk out/aligned.apk
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" sign \
+            --ks fyymotion.jks --ks-key-alias fyymotion \
+            --ks-pass "pass:$KS_PASS" --key-pass "pass:$KS_PASS" \
+            --out FYYMotion-v1.0.apk out/aligned.apk
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose FYYMotion-v1.0.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: FYYMotion-v1.0.apk
+          path: FYYMotion-v1.0.apk

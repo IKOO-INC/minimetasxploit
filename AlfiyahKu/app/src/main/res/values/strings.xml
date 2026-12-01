@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlfiyahKu</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Jadwal Menghafal</string>
+
+    <!-- Dashboard -->
+    <string name="dash_title">Jadwal Menghafal</string>
+    <string name="settings_desc">Buka pengaturan</string>
+    <string name="section_today">Hari ini</string>
+    <string name="empty_title">Belum ada jadwal</string>
+    <string name="empty_body">Jadwal menghafal akan muncul di sini.</string>
+    <string name="next_prefix">Jadwal berikutnya</string>
+    <string name="reminder_label">Peringatan</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel_name">Peringatan Jadwal</string>
+    <string name="notif_channel_desc">Mengingatkan waktu-waktu menghafal.</string>
+    <string name="notif_title">Waktu menghafal</string>
+    <string name="notif_open">Buka jadwal</string>
+    <string name="permission_title">Izin notifikasi</string>
+    <string name="permission_msg">Izinkan notifikasi agar AlfiyahKu dapat mengingatkan setiap waktu menghafal. Jadwal tetap bisa dilihat meski izin ini ditolak.</string>
+    <string name="permission_allow">Izinkan</string>
+    <string name="permission_denied">Tidak sekarang</string>
+    <string name="permission_granted">Notifikasi diaktifkan</string>
+    <string name="permission_denied_toast">Izin ditolak — peringatan tidak aktif</string>
+    <string name="notif_status_on">Notifikasi: aktif</string>
+    <string name="notif_status_off">Notifikasi: belum diizinkan</string>
+
+    <!-- Settings -->
+    <string name="action_settings">Pengaturan</string>
+    <string name="settings_section_theme">Tampilan</string>
+    <string name="theme_label">Tema</string>
+    <string name="theme_auto">Otomatis (ikut sistem)</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+
+    <string name="settings_section_system">Agar Tidak Dimatikan Sistem</string>
+    <string name="system_battery_status_on">Optimasi baterai: diizinkan</string>
+    <string name="system_battery_status_off">Optimasi baterai: dibatasi</string>
+    <string name="system_battery_btn">Baterai tanpa batasan</string>
+    <string name="system_autostart_btn">Pengaturan Auto-start</string>
+    <string name="system_desc">HiOS/XOS sering mematikan aplikasi di latar belakang. Aktifkan kedua pengaturan ini agar peringatan jadwal tetap berjalan.</string>
+
+    <string name="settings_section_about">Tentang</string>
+    <string name="about_version">Versi</string>
+    <string name="about_data_title">Data jadwal</string>
+    <string name="about_data_msg">Jadwal disimpan lokal di perangkat dari rencana 500 bait (29 Nov–12 Des 2026).</string>
+
+    <string name="action_back">Kembali</string>
+</resources>

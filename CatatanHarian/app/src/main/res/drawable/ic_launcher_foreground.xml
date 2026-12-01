@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blok catatan putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,22h36a8,8 0 0,1 8,8v48a8,8 0 0,1 -8,8H36a8,8 0 0,1 -8,-8V30a8,8 0 0,1 8,-8z" />
+    <!-- Pojok lipat -->
+    <path
+        android:fillColor="#E3E8F4"
+        android:pathData="M68,22v8h8a8,8 0 0,0 8,-8h-16a8,8 0 0,0 -8,8z" />
+    <!-- Garis tulisan -->
+    <path
+        android:fillColor="#3B5BDB"
+        android:pathData="M46,44h22v2.6H46z" />
+    <path
+        android:fillColor="#3B5BDB"
+        android:pathData="M46,56h22v2.6H46z" />
+    <path
+        android:fillColor="#3B5BDB"
+        android:pathData="M46,68h14v2.6H46z" />
+</vector>
