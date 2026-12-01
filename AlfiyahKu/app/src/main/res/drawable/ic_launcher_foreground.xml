@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bulan sabit (crescent) putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58.75,37.7 A22,22 0 0,0 58.75,70.3 A17,17 0 0,1 58.75,37.7 Z" />
+    <!-- Bintang lima putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,50 L81.68,51.38 L85.25,51.45 L82.94,52.59 L83.94,58.05 L81,56 L77.56,58.05 L78.56,52.59 L75.25,51.45 L76.83,51.38 Z" />
+</vector>

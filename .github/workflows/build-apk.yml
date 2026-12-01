@@ -1,0 +1,58 @@
+name: Build & Sign APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          build-tools: 34.0.0
+          platforms: android-34
+
+      - name: Generate keystore
+        env:
+          KS_PASS: ${{ secrets.KS_PASS }}
+        run: |
+          keytool -genkeypair -v \
+            -alias catatan \
+            -keyalg RSA -keysize 2048 \
+            -validity 9460 \
+            -keystore catatan-harian.jks \
+            -storepass "$KS_PASS" -keypass "$KS_PASS" \
+            -dname "CN=Catatan Harian, OU=App, O=Fyy, L=Jakarta, ST=Jakarta, C=ID"
+
+      - name: Build release APK (Gradle)
+        run: ./gradlew :app:assembleRelease --no-daemon
+
+      - name: Sign APK (v1+v2+v3)
+        env:
+          KS_PASS: ${{ secrets.KS_PASS }}
+        run: |
+          mkdir -p out
+          "$ANDROID_HOME/build-tools/34.0.0/zipalign" -p -f 4 \
+            app/build/outputs/apk/release/app-release-unsigned.apk out/aligned.apk
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" sign \
+            --ks catatan-harian.jks --ks-key-alias catatan \
+            --ks-pass "pass:$KS_PASS" --key-pass "pass:$KS_PASS" \
+            --out CatatanHarian-v1.0.apk out/aligned.apk
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose CatatanHarian-v1.0.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: CatatanHarian-v1.0.apk
+          path: CatatanHarian-v1.0.apk

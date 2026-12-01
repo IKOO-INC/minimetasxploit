@@ -1,0 +1,10 @@
+# Output build
+/build/
+/.gradle/
+/local.properties
+*.iml
+.idea/
+
+# Artefak rilis (didistribusikan terpisah, bukan bagian source)
+*.apk
+*.jks

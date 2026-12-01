@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Catatan Harian</string>
+
+    <!-- Aksi umum -->
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_add">Tambah catatan</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_back">Kembali</string>
+
+    <!-- Layar utama -->
+    <string name="search_hint">Cari catatan\u2026</string>
+    <string name="fab_add_desc">Tambah catatan</string>
+    <string name="settings_desc">Buka pengaturan</string>
+    <string name="empty_title">Belum ada catatan</string>
+    <string name="empty_body">Tekan tombol tambah untuk membuat catatan pertamamu.</string>
+    <string name="note_meta_prefix">Diubah</string>
+
+    <!-- Layar editor -->
+    <string name="title_new">Catatan baru</string>
+    <string name="title_edit">Ubah catatan</string>
+    <string name="hint_judul">Judul catatan</string>
+    <string name="hint_isi">Tulis isi catatan\u2026</string>
+    <string name="save_desc">Simpan catatan</string>
+    <string name="delete_desc">Hapus catatan</string>
+    <string name="untitled">Catatan tanpa judul</string>
+
+    <!-- Pesan -->
+    <string name="msg_saved">Catatan disimpan</string>
+    <string name="msg_deleted">Catatan dihapus</string>
+    <string name="msg_load_error">Gagal memuat catatan</string>
+    <string name="confirm_delete_title">Hapus catatan?</string>
+    <string name="confirm_delete_msg">Catatan ini akan dihapus permanen.</string>
+    <string name="confirm_discard_title">Keluar tanpa simpan?</string>
+    <string name="confirm_discard_msg">Perubahan belum disimpan dan akan hilang.</string>
+    <string name="delete_positive">Hapus</string>
+    <string name="delete_negative">Batal</string>
+    <string name="discard_confirm">Keluar</string>
+    <string name="discard_cancel">Batal</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_section_theme">Tampilan</string>
+    <string name="theme_label">Tema</string>
+    <string name="theme_auto">Otomatis (ikut sistem)</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="about_version">Versi</string>
+    <string name="about_storage">Penyimpanan</string>
+    <string name="about_storage_msg">Catatan disimpan secara lokal di perangkat ini.</string>
+</resources>

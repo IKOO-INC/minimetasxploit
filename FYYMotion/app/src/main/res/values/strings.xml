@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FYYMOTION</string>
+
+    <!-- Bottom nav -->
+    <string name="tab_profil">Profil</string>
+    <string name="tab_dasbor">Dasbor</string>
+    <string name="tab_order">Order</string>
+    <string name="tab_transaksi">Transaksi</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Profil publik -->
+    <string name="hero_cta_primary">%1$s</string>
+    <string name="showreel_label">Showreel</string>
+    <string name="section_keunggulan">Keunggulan</string>
+    <string name="section_layanan">Layanan</string>
+    <string name="section_proses">Proses</string>
+    <string name="section_portofolio">Portofolio</string>
+    <string name="section_testimoni">Testimoni</string>
+    <string name="cta_chat">Chat WhatsApp</string>
+    <string name="kontak">Kontak</string>
+    <string name="buka_di_browser">Buka di browser</string>
+    <string name="testmoni_empty">Belum ada testimoni.</string>
+
+    <!-- Login -->
+    <string name="login_title">Masuk Admin</string>
+    <string name="login_subtitle">Ruang operasional FYYMOTION</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_error">Username atau password salah</string>
+    <string name="login_success">Masuk berhasil</string>
+    <string name="login_required_title">Login diperlukan</string>
+    <string name="login_required_msg">Dasbor, order, dan keuangan adalah ruang admin. Masuk untuk melanjutkan.</string>
+    <string name="login_required_button">Masuk</string>
+
+    <!-- Dasbor -->
+    <string name="dash_title">Dasbor</string>
+    <string name="dash_income">Pemasukan</string>
+    <string name="dash_expense">Pengeluaran</string>
+    <string name="dash_profit">Laba Bersih</string>
+    <string name="dash_balance">Saldo Kas</string>
+    <string name="dash_chart_title">Pemasukan vs Pengeluaran (6 bulan)</string>
+    <string name="dash_orders_title">Ringkasan Order</string>
+    <string name="dash_order_count">%1$d order aktif</string>
+    <string name="dash_open_antrian">Buka Antrian Kerja</string>
+    <string name="dash_open_keuangan">Buka Keuangan</string>
+    <string name="dash_no_data">Belum ada data transaksi.</string>
+
+    <!-- Order -->
+    <string name="order_title">Order</string>
+    <string name="order_search_hint">Cari kode, client, atau WA\u2026</string>
+    <string name="order_empty">Belum ada order.</string>
+    <string name="order_filter_all">Semua</string>
+    <string name="order_detail_title">Detail Order</string>
+    <string name="order_client">Client</string>
+    <string name="order_queue">No. Antrian</string>
+    <string name="order_code">Kode Order</string>
+    <string name="order_type">Jenis Animasi</string>
+    <string name="order_package">Paket</string>
+    <string name="order_duration">Durasi</string>
+    <string name="order_resolution">Resolusi</string>
+    <string name="order_format">Format Output</string>
+    <string name="order_priority">Prioritas</string>
+    <string name="order_entered">Tanggal Masuk</string>
+    <string name="order_deadline">Deadline</string>
+    <string name="order_price">Harga</string>
+    <string name="order_dp">DP</string>
+    <string name="order_payment_status">Status Pembayaran</string>
+    <string name="order_method">Metode Bayar</string>
+    <string name="order_status">Status Order</string>
+    <string name="order_progress">Progress</string>
+    <string name="order_brief">Brief</string>
+    <string name="order_script">Script / Teks</string>
+    <string name="order_reference">Referensi</string>
+    <string name="order_revision_note">Catatan Revisi</string>
+    <string name="order_links">Link</string>
+    <string name="order_link_preview">Preview</string>
+    <string name="order_link_result">Hasil Final</string>
+    <string name="order_link_drive">Assets Google Drive</string>
+    <string name="order_chat_wa">Chat WhatsApp</string>
+    <string name="order_copy_wa">Salin Nomor WA</string>
+    <string name="order_copy_done">Nomor disalin</string>
+    <string name="order_change_status">Ubah Status</string>
+    <string name="order_status_updated">Status diperbarui</string>
+    <string name="order_wa_not_set">Nomor WhatsApp belum diisi</string>
+
+    <!-- Status badges -->
+    <string name="status_masuk">Order Masuk</string>
+    <string name="status_antrian">Dalam Antrian</string>
+    <string name="status_proses">Sedang Diproses</string>
+    <string name="status_revisi">Minta Revisi</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="status_batal">Batal</string>
+    <string name="pay_belum">Belum Bayar</string>
+    <string name="pay_dp">DP</string>
+    <string name="pay_lunas">Lunas</string>
+
+    <!-- Antrian -->
+    <string name="antrian_title">Antrian Kerja</string>
+    <string name="antrian_front">Antrian Terdepan</string>
+    <string name="antrian_empty_col">Kosong</string>
+
+    <!-- Transaksi -->
+    <string name="trx_title">Transaksi</string>
+    <string name="trx_search_hint">Cari keterangan\u2026</string>
+    <string name="trx_empty">Belum ada transaksi.</string>
+    <string name="trx_filter_income">Pemasukan</string>
+    <string name="trx_filter_expense">Pengeluaran</string>
+    <string name="trx_date">Tanggal</string>
+    <string name="trx_desc">Keterangan</string>
+    <string name="trx_amount">Jumlah</string>
+    <string name="trx_method">Metode</string>
+
+    <!-- Keuangan -->
+    <string name="keuangan_title">Keuangan</string>
+    <string name="keuangan_journal">Jurnal Umum</string>
+    <string name="keuangan_neraca">Neraca Saldo</string>
+    <string name="keuangan_empty">Belum ada data keuangan.</string>
+    <string name="journal_debit">Debit</string>
+    <string name="journal_credit">Kredit</string>
+    <string name="neraca_account">Akun</string>
+    <string name="neraca_balance">Saldo</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_theme">Tampilan</string>
+    <string name="theme_label">Tema</string>
+    <string name="theme_auto">Otomatis (ikut sistem)</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_section_session">Sesi</string>
+    <string name="logout_button">Logout</string>
+    <string name="logout_msg">Keluar dari ruang admin?</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="about_version">Versi</string>
+    <string name="about_desc">Versi mobile dari FYYMOTION — portal order &amp; keuangan jasa animasi motion graphic. Data tersimpan lokal di perangkat.</string>
+    <string name="back">Kembali</string>
+</resources>

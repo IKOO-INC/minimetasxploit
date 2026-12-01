@@ -1,0 +1,35 @@
+#!/bin/sh
+#
+# Gradle start-up script (wrapper) untuk proyek FYYMotion.
+# Wrapper jar di gradle/wrapper/gradle-wrapper.jar mengunduh
+# Gradle 8.7 sesuai gradle-wrapper.properties saat pertama dijalankan.
+
+# Penentuan direktori aplikasi (mengatasi symlink).
+PRG="$0"
+while [ -h "$PRG" ]; do
+  ls=`ls -ld "$PRG"`
+  link=`expr "$ls" : '.*-> \(.*\)$'`
+  if expr "$link" : '/.*' > /dev/null; then
+    PRG="$link"
+  else
+    PRG=`dirname "$PRG"`/"$link"
+  fi
+done
+APP_HOME=`dirname "$PRG"`/
+cd "$APP_HOME" > /dev/null
+APP_HOME=`pwd`
+
+# Pilih java.
+if [ -n "$JAVA_HOME" ] ; then
+  JAVACMD="$JAVA_HOME/bin/java"
+else
+  JAVACMD=`which java`
+fi
+
+if [ ! -x "$JAVACMD" ] ; then
+  echo "Error: JAVA_HOME tidak diatur dan java tidak ada di PATH." >&2
+  exit 1
+fi
+
+CLASSPATH=$APP_HOME/gradle/wrapper/gradle-wrapper.jar
+exec "$JAVACMD" $JAVA_OPTS -classpath "$CLASSPATH" org.gradle.wrapper.GradleWrapperMain "$@"
